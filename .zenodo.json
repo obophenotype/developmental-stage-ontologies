@@ -1,0 +1,32 @@
+{
+  "title": "Developmental stage ontologies",
+  "description": "Developmental stage ontologies for many animal species (including HsapDv for human and MmusDv for mouse), together with the merged life-stages ontology. Developed at https://github.com/obophenotype/developmental-stage-ontologies.",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "ontology",
+    "developmental stage",
+    "life stage",
+    "OBO Foundry"
+  ],
+  "creators": [
+    { "name": "Niknejad, Anne", "affiliation": "University of Lausanne" },
+    { "name": "Bastian, Frederic" },
+    { "name": "Mungall, Chris", "affiliation": "Lawrence Berkeley National Laboratory" },
+    { "name": "Matentzoglu, Nico", "affiliation": "Semanticly" },
+    { "name": "Echchiki, Amina", "affiliation": "SIB Swiss Institute of Bioinformatics" },
+    { "name": "Goutte-Gattat, Damien", "affiliation": "University of Cambridge" },
+    { "name": "Bradford, Yvonne" },
+    { "name": "Caron, Anita", "affiliation": "ARC Semantics" },
+    { "name": "Hoyt, Charles Tapley" },
+    { "name": "Haendel, Melissa" },
+    { "name": "Bairoch, Amos", "affiliation": "SIB Swiss Institute of Bioinformatics and University of Geneva" },
+    { "name": "Leinweber, Katrin" }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/obophenotype/developmental-stage-ontologies",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
