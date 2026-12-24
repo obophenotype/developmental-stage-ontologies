@@ -1,3 +1,6 @@
+# ODK-managed rules, do not modify
+# If you need to add your own ignore rules, you may do so below
+# the "End ODK-managed rules" marker at the end of this file.
 .DS_Store
 semantic.cache
 bin/
@@ -6,8 +9,25 @@ bin/
 *.tmp.obo
 *.tmp.owl
 *.tmp.json
+*-relation-graph.tsv.gz
+.template.db
 
 .github/token.txt
+
+/life-stages.owl
+/life-stages.obo
+/life-stages.json
+/life-stages.db
+/life-stages-base.*
+/life-stages-basic.*
+/life-stages-full.*
+/life-stages-simple.*
+/life-stages-simple-non-classified.*
+/mappings/
+/patterns/
+/reports/
+/subsets/
+/bridges/
 
 src/ontology/mirror
 src/ontology/mirror/*
@@ -16,13 +36,12 @@ src/ontology/reports/*
 src/ontology/life-stages.owl
 src/ontology/life-stages.obo
 src/ontology/life-stages.json
+src/ontology/life-stages.db
 src/ontology/life-stages-base.*
 src/ontology/life-stages-basic.*
 src/ontology/life-stages-full.*
 src/ontology/life-stages-simple.*
 src/ontology/life-stages-simple-non-classified.*
-src/ontology/components/*.owl
-src/ontology/components/*.json
 
 src/ontology/seed.txt
 src/ontology/dosdp-tools.log
@@ -31,6 +50,8 @@ src/ontology/ontologyterms.txt
 src/ontology/simple_seed.txt
 src/ontology/patterns
 src/ontology/merged-life-stages-edit.owl
+src/ontology/life-stages-edit.properties
+src/ontology/bridges
 
 src/ontology/target/
 src/ontology/tmp/*
@@ -46,5 +67,17 @@ src/patterns/data/**/*.ofn
 src/patterns/data/**/*.txt
 src/patterns/pattern_owl_seed.txt
 src/patterns/all_pattern_terms.txt
+
+# End of ODK-managed rules
+
+
+
+src/ontology/components/*.owl
+src/ontology/components/*.json
+
+
+
+
+
 
 docs/odk-workflows/EditorsWorkflow.md

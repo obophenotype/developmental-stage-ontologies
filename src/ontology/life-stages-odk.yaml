@@ -3,6 +3,7 @@ title: "Developmental Stages Ontology"
 github_org: obophenotype
 repo: developmental-stage-ontologies
 git_main_branch: master
+manage_import_declarations: false
 use_mappings: True
 namespaces:
   - http://purl.obolibrary.org/obo/AcarDv_
@@ -69,7 +70,6 @@ import_group:
     - <http://purl.obolibrary.org/obo/ENVO_*>
     - <http://purl.obolibrary.org/obo/SO_*>
   slme_individuals: exclude
-  mirror_max_time_download: 400
   products:
     - id: omo
     - id: ro
@@ -83,13 +83,14 @@ sssom_mappingset_group:
 
 robot_java_args: '-Xmx8G'
 allow_equivalents: all
-robot_report:
-  release_reports: True
-  fail_on : NONE
-  use_labels: False
-  custom_profile: False
-  ensure_owl2dl_profile: True
-  report_on:
-    - life-stages-full.owl
+robot:
+  report:
+    release_reports: True
+    fail_on : NONE
+    use_labels: False
+    custom_profile: False
+    ensure_owl2dl_profile: True
+    report_on:
+      - life-stages-full.owl
 documentation:
   documentation_system: mkdocs
