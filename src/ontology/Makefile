@@ -237,6 +237,51 @@ all_reports: custom_reports robot_reports
 $(REPORTDIR)/%-obo-report.tsv: % | $(REPORTDIR)
 	$(ROBOT) report --input $< $(REPORT_LABEL) $(REPORT_PROFILE_OPTS) \
 	                --fail-on $(REPORT_FAIL_ON) \
+	                --base-iri http://purl.obolibrary.org/obo/AcarDv_ \
+	                --base-iri http://purl.obolibrary.org/obo/BtauDv_ \
+	                --base-iri http://purl.obolibrary.org/obo/CfamDv_ \
+	                --base-iri http://purl.obolibrary.org/obo/ChirDv_ \
+	                --base-iri http://purl.obolibrary.org/obo/CporDv_ \
+	                --base-iri http://purl.obolibrary.org/obo/DpseDv_ \
+	                --base-iri http://purl.obolibrary.org/obo/DsimDv_ \
+	                --base-iri http://purl.obolibrary.org/obo/EcabDv_ \
+	                --base-iri http://purl.obolibrary.org/obo/FcatDv_ \
+	                --base-iri http://purl.obolibrary.org/obo/GgalDv_ \
+	                --base-iri http://purl.obolibrary.org/obo/GgorDv_ \
+	                --base-iri http://purl.obolibrary.org/obo/HsapDv_ \
+	                --base-iri http://purl.obolibrary.org/obo/MdomDv_ \
+	                --base-iri http://purl.obolibrary.org/obo/MmulDv_ \
+	                --base-iri http://purl.obolibrary.org/obo/MmusDv_ \
+	                --base-iri http://purl.obolibrary.org/obo/OanaDv_ \
+	                --base-iri http://purl.obolibrary.org/obo/OariDv_ \
+	                --base-iri http://purl.obolibrary.org/obo/OcunDv_ \
+	                --base-iri http://purl.obolibrary.org/obo/PpanDv_ \
+	                --base-iri http://purl.obolibrary.org/obo/PtroDv_ \
+	                --base-iri http://purl.obolibrary.org/obo/RnorDv_ \
+	                --base-iri http://purl.obolibrary.org/obo/SsalDv_ \
+	                --base-iri http://purl.obolibrary.org/obo/SscrDv_ \
+	                --base-iri http://purl.obolibrary.org/obo/acardv \
+	                --base-iri http://purl.obolibrary.org/obo/btaudv \
+	                --base-iri http://purl.obolibrary.org/obo/cfamdv \
+	                --base-iri http://purl.obolibrary.org/obo/cpordv \
+	                --base-iri http://purl.obolibrary.org/obo/dpsedv \
+	                --base-iri http://purl.obolibrary.org/obo/dsimdv \
+	                --base-iri http://purl.obolibrary.org/obo/ecabdv \
+	                --base-iri http://purl.obolibrary.org/obo/fcatdv \
+	                --base-iri http://purl.obolibrary.org/obo/ggaldv \
+	                --base-iri http://purl.obolibrary.org/obo/ggordv \
+	                --base-iri http://purl.obolibrary.org/obo/hsapdv \
+	                --base-iri http://purl.obolibrary.org/obo/mdomdv \
+	                --base-iri http://purl.obolibrary.org/obo/mmuldv \
+	                --base-iri http://purl.obolibrary.org/obo/mmusdv \
+	                --base-iri http://purl.obolibrary.org/obo/oanadv \
+	                --base-iri http://purl.obolibrary.org/obo/oaridv \
+	                --base-iri http://purl.obolibrary.org/obo/ocundv \
+	                --base-iri http://purl.obolibrary.org/obo/ppandv \
+	                --base-iri http://purl.obolibrary.org/obo/ptrodv \
+	                --base-iri http://purl.obolibrary.org/obo/rnordv \
+	                --base-iri http://purl.obolibrary.org/obo/ssaldv \
+	                --base-iri http://purl.obolibrary.org/obo/sscrdv \
 	                --print 5 --output $@
 
 # ROBOT OWL profile check
@@ -260,7 +305,7 @@ validate_profile_%: $(REPORTDIR)/validate_profile_owl2dl_%.txt
 # in files whose name is of the form NAME-violation.sparql. Adding the
 # NAME in the list below will enable the corresponding check.
 
-SPARQL_VALIDATION_CHECKS = owldef-self-reference iri-range label-with-iri multiple-replaced_by
+SPARQL_VALIDATION_CHECKS = owldef-self-reference iri-range label-with-iri multiple-replaced_by dc-properties
 
 sparql_test: $(SRCMERGED) | $(REPORTDIR)
 ifneq ($(SPARQL_VALIDATION_CHECKS),)
